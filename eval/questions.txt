@@ -1,0 +1,61 @@
+# question | where the answer is (file, and optionally ::words that must be in the piece). Several right places are separated by ;
+why does Alcom ignore me when I don't say his name | alcom-mate/ear.js ; alcom-mate/brain.js::wake ; alcom-mate/README.md::wake ; alcom-mate/TIMELINE.md::wake
+where do we turn the music down while he listens | alcom-mate/brain.js::duck ; alcom-mate/README.md::music ; alcom-mate/TIMELINE.md::music
+how does the desktop guy climb on my windows | alcom-mate/renderer/mate.js::climb ; alcom-mate/windows-helper.ps1 ; alcom-mate/TIMELINE.md::limb ; alcom-mate/README.md::limb
+what stops him from shutting down the laptop by accident | alcom-mate/README.md::sure ; alcom-mate/brain.js::confirm ; alcom-mate/hands.js::onfirm ; alcom-mate/TIMELINE.md::sure
+why was the wake word changed from Jarvis | alcom-mate/TIMELINE.md::Jarvis ; git:alcom-mate::Jarvis ; git:alcom-mate::Captain
+which voice model does Alcom speak with | alcom-mate/README.md::Kokoro ; alcom-mate/tts.js ; alcom-mate/tts-worker.js
+the whale circles around me every how many seconds | streaming-mate/config.json::orbit ; streaming-mate/README.md::ircl ; streaming-mate/server.js::orbit ; streaming-mate/TIMELINE.md::ircl
+how do I put melvin into OBS | streaming-mate/README.md::OBS
+prompt I used to make the whale model in Tripo | streaming-mate/TRIPO-PROMPT.md
+what happens to Melvi when a game takes the GPU | streaming-mate/light.js ; streaming-mate/TIMELINE.md::Light ; streaming-mate/server.js::ahead ; keeper/README.md::Melvi
+launcher buttons did nothing when I clicked | launcher/TIMELINE.md ; git:launcher::utton ; launcher/README.md::utton
+how to add a new script to the start button widget | launcher/README.md
+why do apps wait before coming back after a crash | keeper/core.py::Restarts ; keeper/README.md::crash ; keeper/engine.py::crash
+how do we know a process is really the same one | keeper/core.py::Proc ; keeper/win.py::process_is ; keeper/README.md::number
+what happens if two keepers are open | keeper/win.py::only_copy ; keeper/keeper.pyw::only_copy
+raft kv what happens when the leader dies | raftkv/README.md::leader ; raftkv/docs/DESIGN.md::lect ; raftkv/raftkv/node.py::lect ; raftkv/demo.py
+how did we prove no stale reads | raftkv/README.md::inearizab ; raftkv/tests/test_linearizability.py ; raftkv/tests/test_chaos.py ; raftkv/docs/DESIGN.md::inearizab ; raftkv/raftkv/linearizability.py ; raftkv/raftkv/checker.py
+half written log line after a power cut | raftkv/raftkv/storage.py ; raftkv/README.md::orn ; raftkv/docs/DESIGN.md::orn ; raftkv/tests/test_storage.py
+how many writes per second does my database do | raftkv/README.md::Writes/s ; raftkv/benchmarks/results.md
+how do followers that fell behind catch up | raftkv/README.md::napshot ; raftkv/docs/DESIGN.md::napshot ; raftkv/raftkv/node.py::napshot
+serverless how much faster with the cache | servellm/README.md::KV cache ; servellm/benchmarks ; servellm/docs/ARCHITECTURE.md::cache
+why was the small draft model slower at first | servellm/README.md::peculative ; servellm/docs/ARCHITECTURE.md::peculative ; servellm/benchmarks::peculative
+how do we make sure the model answers with valid json | servellm/servellm/structured.py ; servellm/README.md::JSON ; servellm/docs/ARCHITECTURE.md::JSON ; servellm/tests/test_structured.py
+where is GPU memory split into small blocks | servellm/servellm/engine ; servellm/servellm/cache.py ; servellm/README.md::aged ; servellm/docs/ARCHITECTURE.md::lock
+how much quality do we lose with 4 bit weights | servellm/README.md::int4 ; servellm/benchmarks::int4 ; servellm/docs/ARCHITECTURE.md::int4
+are we faster than hugging face | servellm/README.md::Hugging Face ; servellm/benchmarks ; servellm/docs/COMPARISON.md ; servellm/COMPARISON.md
+rapa pilot score against bandit | repopilot/README.md::Bandit ; repopilot/benchmarks/results.md::Bandit ; repopilot/docs::Bandit
+how does the agent stop repeating the same failed step | repopilot/repopilot/agent/loop.py ; git:repopilot::repeat ; repopilot/docs::repeat ; repopilot/README.md::repeat ; repopilot/benchmarks/results.md::repeat
+does the bug fixer check its own fix for security holes | repopilot/README.md::pipeline ; repopilot/docs::security ; repopilot/repopilot/pipeline.py ; repopilot/repopilot/agent::vulnerab ; repopilot/repopilot/cli.py::scan
+following user input until it reaches a dangerous call | repopilot/repopilot/scan ; repopilot/README.md::ulnerab ; repopilot/docs::aint
+where do we keep the typed characters so two people's edits merge | livedocs/shared/crdt.js ; livedocs/README.md::CRDT ; livedocs/docs/ARCHITECTURE.md::CRDT
+google docs clone delay with a hundred people typing | livedocs/README.md::100 people ; livedocs/docs/RESULTS.md
+can I still type without internet and have it merge later | livedocs/README.md::offline ; livedocs/docs/ARCHITECTURE.md::ffline ; livedocs/shared/client.js ; livedocs/client/app.js::ffline
+traffic lights reward for the learning part | smartsignal/smartsignal/env.py ; smartsignal/docs/ARCHITECTURE.md::eward ; smartsignal/README.md::reward
+did seeing the neighbour junctions help | smartsignal/README.md::eighbour ; smartsignal/docs/ARCHITECTURE.md::eighbour ; smartsignal/results/RESULTS.md::eighbour
+make the web reader start from a certain sentence | page-reader/README.md::entence ; page-reader/page/scan.js ; page-reader/ui
+can page reader do pdf files | page-reader/README.md::PDF
+why does the mailing box hear the wrong microphone | magic-box/README.md::microphone ; magic-box/public/mic ; magic-box/public::best
+what if papa says yes but change the day | magic-box/README.md::Saturday ; magic-box/match.js ; magic-box/core.js::yes ; magic-box/test
+two people with the same surname in the mail thing | magic-box/README.md::Sharma ; magic-box/match.js ; magic-box/test
+is my trading strategy just lucky | algo-engine/README.md::luck ; algo-engine/lab ; algo-engine/engine::luck ; algo-engine/engine::andom
+how are brokerage and taxes on a trade calculated | algo-engine/engine/charges.py ; algo-engine/config.yaml ; algo-engine/engine::harges ; algo-engine/tests::harges
+what do we not simulate in the trading engine | algo-engine/README.md::not model ; algo-engine/README.md::Income tax
+who has the final say before an order is placed | algo-engine/README.md::risk guard ; algo-engine/engine/risk.py ; algo-engine/engine::isk
+fish swimming in the terminal during npm install | terminal-dive/README.md ; terminal-dive/dive.py ; terminal-dive/TIMELINE.md ; git:terminal-dive
+what if the cave animation crashes in the middle of a download | terminal-dive/README.md::crash ; terminal-dive/dive.py::crash
+punishment when I miss my daily quests | abyssal-system/README.md::reach ; abyssal-system/game/src::reach ; abyssal-system/index.html::reach
+how deep do I need to be for the next rank | abyssal-system/README.md::Rank ; abyssal-system/index.html::Hadal ; abyssal-system/game/src::Hadal
+the judge's mouth moves when he talks | abyssal-system/README.md::jaw ; abyssal-system/game/src/scene/judge.js ; abyssal-system/game/src::jaw
+where did I say hey minnows in the bitcoin video | video-transcriber/output/2026-12-15::minnows
+part in the EVE video where I can't figure out how to shoot | video-transcriber/output/EVE::shoot ; video-transcriber/output/EVE::fire
+words the transcriber keeps getting wrong | video-transcriber/glossary.txt ; video-transcriber/README.md::lossary ; video-transcriber/TIMELINE.md::lossary ; video-transcriber/glossaries ; video-transcriber/transcribe.py::lossary
+why did the speech model fail to save on windows | video-transcriber/TIMELINE.md::symlink ; video-transcriber/transcribe.py::symlink ; video-transcriber/README.md::symlink
+what is left to do on the video transcriber | video-transcriber/README.md::[ ]
+how does the chess program pick a move | small-projects/chess-engine/README.md ; small-projects/chess-engine/chessengine/search.py
+my own git, how is a commit stored on disk | small-projects/mini-git/README.md ; small-projects/mini-git/minigit/objects.py ; small-projects/mini-git/minigit::ommit ; small-projects/mini-git/docs
+redis clone does the data survive a restart | small-projects/miniredis::aof ; small-projects/miniredis::AOF ; small-projects/miniredis::ppend
+pressing ctrl z in my shell | small-projects/myshell::^Z ; small-projects/myshell::SIGTSTP ; small-projects/myshell::topped ; small-projects/myshell::uspend
+web server keeps working when one backend is down | small-projects/tinyhttp/README.md::balancer ; small-projects/tinyhttp/tinyhttp/balancer.py ; small-projects/tinyhttp::ackend
+how does the usage widget get my claude limits | claude-usage-widget/usage_widget.pyw ; claude-usage-widget/TIMELINE.md ; claude-usage-widget/usage_feed.py ; git:claude-usage-widget

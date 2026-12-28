@@ -1,0 +1,8 @@
+{
+  "app": "Project memory",
+  "run": "alcom_orders.py",
+  "tools": [
+    { "name": "find_in_projects", "about": "Search his own code, notes and chats for something.", "args": { "words": "what to look for" }, "need": ["words"], "seconds": 40,
+      "say": ["(?:search|look in|check) (?:my )?(?:projects|code|memory|notes) for (?<words>.+)", "where (?:did|do) i (?:write|say|do|have|put|use) (?:about )?(?<words>.+)", "where(?:'s| is) (?<words>.+) in my (?:code|projects)"] }
+  ]
+}

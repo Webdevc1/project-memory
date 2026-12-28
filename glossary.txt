@@ -1,0 +1,14 @@
+# When dictation writes one thing and you mean another:   heard => meant
+serverless => ServeLLM
+server llm => ServeLLM
+serve lm => ServeLLM
+rapa pilot => RepoPilot
+rapapilot => RepoPilot
+alchem => Alcom
+alchemy => Alcom
+alkim => Alcom
+melvyn => Melvi
+melvin => Melvi
+varudo => Warudo
+soul leveling => Solo Leveling
+sola levelling => Solo Leveling
